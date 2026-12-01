@@ -75,5 +75,4 @@ representations.
 ## Scope
 
 This repository records a computational catalogue and verified identifications with existing LMFDB
-entries. It does not claim that the full 5,120-group catalogue has already been incorporated into
-the live LMFDB.
+entries. 
