@@ -5,7 +5,7 @@
 // It loads Archer_nonsolvable3840.m from the same directory.
 ///////////////////////////////////////////////////////////////////////////
 
-load "Archer_NonSolvable3840.m";
+load "Archer_nonSolvable3840.m";
 
 ArcherLMFDB3840RF := recformat< lmfdbLabel, lmfdbDegree,
     lmfdbGeneratorImages, catalogueFamily, cataloguePosition, catalogueId,
