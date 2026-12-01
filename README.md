@@ -1,11 +1,8 @@
-# nonsolvable-groups-3840-lmfdb
-GAP and Magma permutation-generator archives for the 5,120 non-solvable groups of order 3,840, with explicit verified isomorphisms matching the catalogue to all 143 groups of that order currently represented in the LMFDB. 
-# Non-solvable groups of order 3,840
+# Non-solvable groups of order 3,840 for the LMFDB project 
 
-This project provides compact permutation-generator data for the non-solvable groups of order
-\(3,840 = 60\cdot 64\), together with explicit identifications of the groups already represented
-in the LMFDB. The data are intended to support reproducible computations and LMFDB
-integration. https://www.lmfdb.org/Groups/Abstract/
+This project provides compact permutation-generator data for the 5120 non-solvable groups of order
+\(3,840 = 60\cdot 64\), together with explicit identifications of the 143 groups already represented in the LMFDB. The data are intended to support reproducible computations and LMFDB
+integration for GAP and MAGMA. https://www.lmfdb.org/Groups/Abstract/
 
 ## Catalogue
 
