@@ -1,10 +1,15 @@
 # GAP archives: non-solvable groups of order 3,840
+This project provides compact permutation-generator data for the 5120 non-solvable groups of order 3840 (designed for the LMFDB project)
+https://www.lmfdb.org/Groups/Abstract/ 
+https://news.mit.edu/2016/international-team-launches-atlas-mathematical-objects-0510
 
 This directory contains five GAP archives covering the **5,120 isomorphism
 types of non-solvable groups of order 3,840** in the Archer catalogue. Each
 record gives permutation generators for a group, together with family-specific
 metadata. The five `.g` files are also bundled in
 [`NonSolvable_Groups3840_LMFDB_archive_Archer.zip`](NonSolvable_Groups3840_LMFDB_archive_Archer.zip).
+
+
 
 ## The five archives
 
