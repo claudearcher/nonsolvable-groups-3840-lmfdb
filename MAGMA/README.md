@@ -1,6 +1,7 @@
 ## Magma catalogue and verification
 
 This directory contains a Magma representation of the 5,120 nonsolvable groups of order 3,840 in the Archer catalogue, together with data for the 143 explicit correspondences with groups already represented in the LMFDB.
+https://news.mit.edu/2016/international-team-launches-atlas-mathematical-objects-0510
 
 ### Files
 
