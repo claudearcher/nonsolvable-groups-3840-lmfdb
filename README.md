@@ -3,6 +3,7 @@
 This project provides compact permutation-generator data for the 5120 non-solvable groups of order
 \(3,840 = 60\cdot 64\), together with explicit identifications of the 143 groups already represented in the LMFDB. The data are intended to support reproducible computations and LMFDB
 integration for GAP and MAGMA. https://www.lmfdb.org/Groups/Abstract/
+https://news.mit.edu/2016/international-team-launches-atlas-mathematical-objects-0510
 
 ## Catalogue
 
